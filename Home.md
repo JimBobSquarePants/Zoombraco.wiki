@@ -4,6 +4,6 @@ Here you will find all the necessary documentation to develop a website using th
 
 * [Installation](https://github.com/JimBobSquarePants/Zoombraco/wiki/Installation)
 * [Models](https://github.com/JimBobSquarePants/Zoombraco/wiki/Models)
-* Controllers
+* [Controllers](https://github.com/JimBobSquarePants/Zoombraco/wiki/Controllers)
 * Views
 
