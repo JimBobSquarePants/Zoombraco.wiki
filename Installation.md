@@ -2,7 +2,7 @@
 
 Installing the framework has been developed to be as painless as possible. This is done via [Nuget](https://www.nuget.org/packages/Zoombraco).
 
-```
+```shellsession
 Install-Package Zoombraco
 ```
 
@@ -20,7 +20,7 @@ https://www.myget.org/F/zoombraco/
 
 Once the package has been installed you will see the following application settings added to the web.config:
 
-```
+```xml
 <!--The currently installed Zoombraco version.-->
 <add key="Zoombraco:Version" value="0.5.0" />
 
@@ -33,7 +33,7 @@ Once the package has been installed you will see the following application setti
 
 Additionally the existing value will be set to false to prevent compatibility issues with Ditto.
 
-```
+```xml
 <add key="Umbraco.ModelsBuilder.Enable" value="false" />
 ```
 
