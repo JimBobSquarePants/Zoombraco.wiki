@@ -18,6 +18,19 @@ https://www.myget.org/F/zoombraco/api/v3/index.json
 https://www.myget.org/F/zoombraco/
 ```
 
+You will need to setup the correct feed details in your Nuget.config as follows:
+
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<configuration>
+  <packageSources>
+    <add key="nuget.org" value="https://www.nuget.org/api/v2/" />
+    <add key="myget.ditto" value="https://www.myget.org/F/umbraco-ditto/" />
+    <add key="myget.zoombraco" value="https://www.myget.org/F/zoombraco/"/>
+  </packageSources>
+</configuration>
+```
+
 Once the package has been installed you will see the following application settings added to the web.config:
 
 ```xml
