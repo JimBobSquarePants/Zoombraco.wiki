@@ -7,5 +7,5 @@ Here you will find all the necessary documentation to develop a website using th
 * [RenderPage](https://github.com/JimBobSquarePants/Zoombraco/wiki/RenderPage)
 * [Controllers](https://github.com/JimBobSquarePants/Zoombraco/wiki/Controllers)
 * [Views](https://github.com/JimBobSquarePants/Zoombraco/wiki/Views)
-* Search
+* [Search](https://github.com/JimBobSquarePants/Zoombraco/wiki/Search)
 
