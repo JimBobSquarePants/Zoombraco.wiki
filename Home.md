@@ -2,7 +2,7 @@
 
 Here you will find all the necessary documentation to develop a website using the framework.
 
-* Installation
+* [Installation](https://github.com/JimBobSquarePants/Zoombraco/wiki/Installation)
 * Models
 * Controllers
 * Views
