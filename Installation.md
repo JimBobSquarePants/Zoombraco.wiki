@@ -1,4 +1,4 @@
-# Installation
+# Installing the Framework
 
 Installing the framework has been developed to be as painless as possible. This is done via [Nuget](https://www.nuget.org/packages/Zoombraco).
 
