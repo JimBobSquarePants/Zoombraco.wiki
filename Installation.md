@@ -3,7 +3,7 @@
 Installing the framework has been developed to be as painless as possible. This is done via [Nuget](https://www.nuget.org/packages/Zoombraco).
 
 ```shellsession
-Install-Package Zoombraco
+PM> Install-Package Zoombraco
 ```
 
 Alternatively nightly releases can be installed from the [MyGet](https://www.myget.org/gallery/zoombraco) feed. The source for which are as follows.
