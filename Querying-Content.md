@@ -5,9 +5,14 @@ ZoombracoViewPage<T>` classes bound to the `UmbracoHelper` present in each class
 
 ## API 
 
-`ContentHelper` provides a simple but immensely powerful API for retrieving published content.
+`ContentHelper` provides a simple but immensely powerful API for retrieving published content. All the generic types can accept base classes and interfaces as well as concrete classes allowing polymorphic querying of strong types.
 
 ``` csharp
+/// <summary>
+/// Gets the underlying <see cref="UmbracoHelper"/> for querying published content or media.
+/// </summary>
+public UmbracoHelper UmbracoHelper { get; }
+
 /// <summary>
 /// Registers the given type to allow conversion. All types inheriting Page, Component, or NestedComponent
 /// are automatically registered.
