@@ -85,7 +85,7 @@ public class Generic : Page, IHeroPanel, INested
 
 Multiple search resolvers can be added to properties to resolve the values from complex objects. The `ZoombracoSearchResolver` provides all the properties and methods required to return both single and multilingual property results.
 
-Here's the complete code for the `NestedRichTextSearchResolver` class. This class could be adapted to searve as a base class for all search resolvers.
+Here's the complete code for the `NestedRichTextSearchResolver` class. This class could be adapted to serve as a base class for all search resolvers.
 
 ```csharp
 /// <summary>
