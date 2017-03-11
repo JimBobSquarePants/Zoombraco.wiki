@@ -6,7 +6,7 @@ The classification of these types is as follows:
 
 - `Page` Any content representing a web page that has a public url.
 - `Component` A reusable block of content that can be shared across one or more pages. Generally stored in a library.
-- `Nested Component` A non-reusable, nested, block of content that can be used as part of a collection to build page content.
+- `NestedComponent` A non-reusable, nested, block of content that can be used as part of a collection to build page content.
 
 ## Page
 An example `Page` implementation would be as follows.
